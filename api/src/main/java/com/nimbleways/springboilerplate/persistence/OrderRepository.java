@@ -1,4 +1,4 @@
-package com.nimbleways.springboilerplate.repositories;
+package com.nimbleways.springboilerplate.persistence;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
