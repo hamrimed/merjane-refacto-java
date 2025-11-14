@@ -1,10 +1,10 @@
 package com.nimbleways.springboilerplate.infrastructure.controllers;
 
-import com.nimbleways.springboilerplate.infrastructure.persistence.entities.OrderEntity;
-import com.nimbleways.springboilerplate.infrastructure.persistence.entities.ProductEntity;
-import com.nimbleways.springboilerplate.infrastructure.persistence.entities.ProductType;
-import com.nimbleways.springboilerplate.infrastructure.persistence.jpa.OrderRepository;
-import com.nimbleways.springboilerplate.infrastructure.persistence.jpa.ProductRepository;
+import com.nimbleways.springboilerplate.infrastructure.adapters.out.persistence.jpa.entities.OrderEntity;
+import com.nimbleways.springboilerplate.infrastructure.adapters.out.persistence.jpa.entities.ProductEntity;
+import com.nimbleways.springboilerplate.infrastructure.adapters.out.persistence.jpa.entities.ProductType;
+import com.nimbleways.springboilerplate.infrastructure.adapters.out.persistence.jpa.repositories.OrderRepository;
+import com.nimbleways.springboilerplate.infrastructure.adapters.out.persistence.jpa.repositories.ProductRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
