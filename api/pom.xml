@@ -265,7 +265,7 @@
 					<referenceUrl>hibernate:spring:com.nimbleways.springboilerplate?dialect=org.hibernate.dialect.PostgreSQL9Dialect</referenceUrl>
 					<promptOnNonLocalDatabase>${liquibase.config.promptOnNonLocalDatabase}</promptOnNonLocalDatabase>
 				</configuration>
-				<!-- required in order for liquibase to run correctly -->
+				<!-- required in orderEntity for liquibase to run correctly -->
 				<dependencies>
 					<dependency>
 						<groupId>org.liquibase.ext</groupId>
